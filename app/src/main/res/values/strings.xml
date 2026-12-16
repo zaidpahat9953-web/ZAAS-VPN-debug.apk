@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ZAAS VPN</string>
+    <string name="developer_name">zaid.1.a</string>
+    <string name="vpn_channel_name">VPN Connection</string>
+    <string name="vpn_channel_description">Shows active VPN tunnel status and live throughput</string>
+    <string name="vpn_notif_title_connected">ZAAS VPN Connected</string>
+    <string name="vpn_notif_title_connecting">Connecting to VPN…</string>
+    <string name="vpn_notif_disconnect">Disconnect</string>
+</resources>
+

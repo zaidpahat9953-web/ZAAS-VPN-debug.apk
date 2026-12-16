@@ -1,0 +1,6 @@
+{
+  "name": "ZAAS VPN",
+  "description": "Fast, secure OpenVPN and WireGuard Android VPN client by zaid.1.a with live relay directory, real IP check, and live traffic stats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
